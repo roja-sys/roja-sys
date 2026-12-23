@@ -60,15 +60,27 @@ A machine learning-based web application designed to predict student academic pe
 **Technologies:** Python, Streamlit, Pandas, NumPy, Scikit-learn, Matplotlib.
 
 ---
+
+
+## 📂 My Repositories
+
 <div align="center">
 
-<a href="https://github.com/roja-sys/test_data">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=test_data&theme=tokyonight&hide_border=true" /> </a>
+<a href="https://github.com/roja-sys/MyTodoApp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=MyTodoApp&theme=tokyonight&hide_border=true" />
+</a>
 
-<a href="https://github.com/roja-sys/s15">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=s15&theme=tokyonight&hide_border=true" /> </a>
+<a href="https://github.com/roja-sys/ContactManager">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=ContactManager&theme=tokyonight&hide_border=true" />
+</a>
 
-<a href="https://github.com/roja-sys/rahulsahofficial">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=rahulsahofficial&theme=tokyonight&hide_border=true" /> </a>
+<a href="https://github.com/roja-sys/Excel-Sales-Dashboard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=Excel-Sales-Dashboard&theme=tokyonight&hide_border=true" />
+</a>
 
 </div>
+
+
 
 ## 📚 Currently Learning
 
@@ -96,13 +108,15 @@ A machine learning-based web application designed to predict student academic pe
 
 </div>
 
-### 📈 Contribution Activity
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=roja-sys&theme=tokyo-night&hide_border=true" width="95%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=roja-sys&theme=tokyonight" width="95%" alt="GitHub Contribution Activity"/>
 
 </div>
+
 
 ## 🌐 Connect With Me
 
@@ -119,8 +133,6 @@ A machine learning-based web application designed to predict student academic pe
 <a href="www.linkedin.com/in/roja-gurung-7562a1317">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<!-- Add your LinkedIn profile when available -->
 
 <br/><br/>
 
