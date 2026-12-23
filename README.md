@@ -60,6 +60,15 @@ A machine learning-based web application designed to predict student academic pe
 **Technologies:** Python, Streamlit, Pandas, NumPy, Scikit-learn, Matplotlib.
 
 ---
+<div align="center">
+
+<a href="https://github.com/roja-sys/test_data">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=test_data&theme=tokyonight&hide_border=true" /> </a>
+
+<a href="https://github.com/roja-sys/s15">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=s15&theme=tokyonight&hide_border=true" /> </a>
+
+<a href="https://github.com/roja-sys/rahulsahofficial">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=roja-sys&repo=rahulsahofficial&theme=tokyonight&hide_border=true" /> </a>
+
+</div>
 
 ## 📚 Currently Learning
 
@@ -75,9 +84,6 @@ A machine learning-based web application designed to predict student academic pe
 
 ## 📊 GitHub Statistics
 
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=roja-sys&show_icons=true&theme=tokyonight&hide_border=true"/>
@@ -90,6 +96,13 @@ A machine learning-based web application designed to predict student academic pe
 
 </div>
 
+### 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=roja-sys&theme=tokyo-night&hide_border=true" width="95%"/>
+
+</div>
 
 ## 🌐 Connect With Me
 
